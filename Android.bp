@@ -1380,7 +1380,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/camera/components/com.mi.node.watermark.so",
             ],
             shared_libs: [
-                "libpiex_shim",
                 "libcutils",
                 "libutils",
                 "libcamera_metadata",
